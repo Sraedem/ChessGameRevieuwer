@@ -32,4 +32,8 @@ De projectinstellingen staan in `.codex/config.toml`; uitleg en beperkingen in `
 
 ## Projectspecifieke aanvullingen
 
-Na `$setup`: vul hier de gekozen bouwstenen en geverifieerde commando's om te ontwikkelen, testen en bouwen aan. Bedenk geen commando's voordat het framework is gekozen en aangemaakt. Zet hier geen lijst van wat getest moet worden.
+- Bouw de lokale webapp met React en Vite.
+- Gebruik het design system in `design-system/` voor de vormgeving.
+- Analyseer zetten met een schaakengine die in de browser draait.
+- Gebruik alleen de openbare Chess.com-koppeling voor publieke partijen.
+- De concrete, geverifieerde commando's om te ontwikkelen, testen en bouwen komen na issue #1. Bedenk ze niet vooraf en zet hier geen lijst van wat getest moet worden.
